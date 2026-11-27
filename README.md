@@ -1,15 +1,5 @@
 # Hi there!👋
 
-I'm Syahmi, a software enthusiast passionate about building cool things with code and exploring new technologies.
-
-Tech Stack:
-*   **Languages:** C Programming, C++, Python
-*   **Tools & Frameworks:** VS Code, MySQL, SQLite
-
-I'm currently learning more about:
-*   Python (freeCodeCamp)
-*   Networking (Cisco Networking Academy)
-*   IT Fundamentals (IBM SkillsBuild)
 
 
 <!--
